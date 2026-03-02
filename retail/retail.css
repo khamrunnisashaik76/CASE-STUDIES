@@ -1,0 +1,273 @@
+/* ===============================
+   GLOBAL RESET & BASE STYLES
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links li {
+  margin-left: 22px;
+}
+
+.nav-links a,
+.nav-links button {
+  color: #ffffff;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+  color: #38bdf8;
+}
+
+.nav-links .active {
+  border-bottom: 2px solid #38bdf8;
+  padding-bottom: 4px;
+}
+
+/* ===============================
+   HERO / HOME PAGE
+================================ */
+.hero {
+  background: linear-gradient(to right, #38bdf8, #22c55e);
+  color: #ffffff;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* ===============================
+   CATEGORIES
+================================ */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.categories .card {
+  background: #ffffff;
+  padding: 25px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* ===============================
+   FORMS (LOGIN, SIGNUP, CONTACT)
+================================ */
+.form-container {
+  background: #ffffff;
+  width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-container input,
+.form-container textarea {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.form-container button {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #020617;
+}
+
+/* ===============================
+   PRODUCTS PAGE
+================================ */
+#productList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+.product {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.product h3 {
+  margin-bottom: 10px;
+}
+
+.product button {
+  margin-top: 10px;
+  background: #22c55e;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.product button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* ===============================
+   CART PAGE
+================================ */
+#cartItems {
+  padding: 30px;
+}
+
+#cartItems div {
+  background: #ffffff;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+#cartItems button {
+  background: #ef4444;
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ===============================
+   CHECKOUT / BILLING
+================================ */
+#total {
+  background: #ffffff;
+  padding: 25px;
+  margin: 20px 30px;
+  border-radius: 10px;
+  font-size: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* ===============================
+   ABOUT & CONTACT
+================================ */
+.page-content {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+
+  .form-container {
+    width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}

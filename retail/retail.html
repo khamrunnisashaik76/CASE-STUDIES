@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRetail</title>
+    <link rel="stylesheet" href="retail.css">
+</head>
+<body>
+    <nav class="navbar">
+       <div class="logo">🛒 SmartRetail</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="cart.html">Cart</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li id="loginLink"><a href="login.html">Login</a></li>
+<li id="signupLink"><a href="signup.html">Signup</a></li>
+<li><button id="logoutBtn" onclick="logout()">Logout</button></li>
+</ul>
+</nav>
+<section class="hero">
+<h1>Welcome to SmartRetail</h1>
+<p>Fresh • Organic • Affordable</p>
+</section>
+<section class="categories">
+<div class="card">Fruits</div>
+<div class="card">Vegetables</div>
+<div class="card">Spices</div>
+<div class="card">Millets</div>
+</section>
+<div class="form-container">
+  <h2>Create Account</h2>
+
+  <form onsubmit="signup(event)">
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="email" id="email" placeholder="Email Address">
+    <input type="password" id="password" placeholder="Password">
+    <input type="password" id="confirm" placeholder="Confirm Password">
+    <button type="submit">Signup</button>
+  </form>
+
+  <p>Already have an account?
+    <a href="login.html">Login here</a>
+  </p>
+</div>
+<form onsubmit="login(event)">
+<input type="email" id="loginEmail">
+<input type="password" id="loginPass">
+<button>Login</button>
+</form>
+<input type="text" placeholder="Search products" onkeyup="searchProduct(this.value)">
+<div id="productList"></div>
+<h2>Order Summary</h2>
+<p id="total"></p>
+<button onclick="window.print()">Print Bill</button>
+<h2>About SmartRetail</h2>
+<p>Providing quality groceries since 2020.</p>
+<form onsubmit="contact(event)">
+<input placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button>Send</button>
+</form>
+<footer>
+<p>© 2026 SmartRetail | Contact: support@smartretail.com</p>
+</footer>
+</body>
+</html>
